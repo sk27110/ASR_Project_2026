@@ -1,0 +1,8 @@
+defaults:
+  - inference
+  - override model: tdnn
+  - _self_
+
+inferencer:
+  from_pretrained: saved/tdnn_quick/model_best.pth
+  save_path: tdnn_quick

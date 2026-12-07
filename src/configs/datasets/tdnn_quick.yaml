@@ -1,0 +1,11 @@
+train:
+  _target_: src.datasets.LibrispeechDataset
+  part: train-clean-100
+  max_audio_length: 12
+  instance_transforms: ${transforms.instance_transforms.train}
+val:
+  _target_: src.datasets.LibrispeechDataset
+  part: dev-clean
+  shuffle_index: true
+  limit: 128
+  instance_transforms: ${transforms.instance_transforms.inference}

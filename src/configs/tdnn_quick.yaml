@@ -1,0 +1,14 @@
+defaults:
+  - baseline
+  - override model: tdnn
+  - override datasets: tdnn_quick
+  - _self_
+
+trainer:
+  n_epochs: 4
+  epoch_len: 100
+lr_scheduler:
+  max_lr: 0.001
+writer:
+  run_name: tdnn_quick
+  mode: offline

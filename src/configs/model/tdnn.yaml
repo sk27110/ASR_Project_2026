@@ -1,0 +1,4 @@
+_target_: src.model.tdnn.TDNN
+n_feats: 128
+channels: 96
+dilations: [1, 2, 4, 8]
