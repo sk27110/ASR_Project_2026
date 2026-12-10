@@ -1,0 +1,5 @@
+_target_: src.model.transformer.TransformerCTC
+n_feats: 128
+width: 128
+heads: 4
+layers: 3

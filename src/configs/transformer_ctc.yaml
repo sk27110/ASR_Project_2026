@@ -1,0 +1,13 @@
+defaults:
+  - tdnn_quick
+  - override model: transformer
+  - _self_
+
+trainer:
+  n_epochs: 30
+  epoch_len: 300
+  monitor: "min val_CER_(Argmax)"
+loss_function:
+  zero_infinity: true
+writer:
+  run_name: transformer_ctc
